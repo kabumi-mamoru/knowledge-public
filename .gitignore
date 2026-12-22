@@ -1,0 +1,23 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# エディター
+.vscode/
+.idea/
+*.swp
+
+# 秘密情報(誤ってフォルダに置いたときの保険)
+.env
+.env.*
+*.pem
+*.ppk
+*.key
+*.jks
+*.keystore
+credentials
+
+# 作業用のファイル
+*.tmp
+*.bak
